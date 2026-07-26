@@ -4,7 +4,7 @@
 # ============================================
 
 # ===== CONFIGURATION (PUT YOUR TOKEN HERE) =====
-$TunnelToken = "eyJhIjoiN2JmYTc3Njg4NDNhNGQyZTQ1MjU3NWM5Yjc0MDFkYTUiLCJ0IjoiZDRjMWIzZWItNWY4My00NTUyLWE2NTktMzJjMTNkMTA4NDllIiwicyI6Ik9XVTFNbUZrT0RVdE56Tm1PUzAwWlRrM0xUaGxOamN0TW1ZeE1qTmhZakprTXpFMyJ9"
+$TunnelToken = "eyJhIjoiN2JmYTc3Njg4NDNhNGQyZTQ1MjU3NWM5Yjc0MDFkYTUiLCJ0IjoiNjAzYzc4YmEtODExNC00ODlhLThlZGYtZDcyNmIzZWRkZjA2IiwicyI6Ik5tRm1ObVkzTlRRdFltUmlOaTAwWW1ZMkxUa3lOMll0TVRNeU1XWmhPREpsTldReCJ9"
 
 # ===== VARIABLES =====
 $ServiceName = "cloudflared"
